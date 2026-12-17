@@ -56,6 +56,16 @@ h4{font-family:inherit}
 .top{font-size:.85rem;text-align:right}
 @media (max-width:34rem){.choices{grid-template-columns:1fr}.toc a{grid-template-columns:5.5rem 1fr}nav.pager{grid-template-columns:1fr 1fr}.pager .all{grid-column:1/-1;order:3;justify-content:center}.line{display:block}.line b{display:block}.narr{margin-left:1rem}}
 
+header.uni{background:var(--head);color:var(--bg);margin:0 0 1rem;max-width:none;padding:0;border:0}
+header.uni .in{max-width:46rem;margin:0 auto;padding:.55rem 1.25rem;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;font-family:Calibri,"Segoe UI",system-ui,sans-serif}
+header.uni a{color:var(--bg);text-decoration:none}
+header.uni .brand{font-weight:700;font-size:1.1rem;margin-right:auto}
+header.uni nav{display:flex;flex-wrap:wrap;gap:.25rem}
+header.uni nav a{padding:.3rem .65rem;border-radius:6px;font-weight:normal}
+header.uni nav a:hover{background:rgba(255,255,255,.15)}
+header.uni nav a[aria-current]{background:var(--bg);color:var(--head)}
+@media (max-width:40rem){header.uni .brand{width:100%}}
+
 /* universal navigation shared by all Ys Strategy sites */
 header.uni{background:var(--head);color:var(--bg);margin:0 0 1.5rem;max-width:none;padding:0;border:0}
 header.uni .in{max-width:var(--w,60rem);margin:0 auto;padding:.55rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;font-family:Calibri,"Segoe UI",system-ui,sans-serif}
